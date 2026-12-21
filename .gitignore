@@ -1,0 +1,18 @@
+# Android
+*.apk
+*.aab
+.gradle/
+build/
+local.properties
+.idea/
+.kotlin/
+captures/
+
+# Desktop
+__pycache__/
+*.pyc
+.venv/
+
+# Servidor
+server/data/
+server/token.txt
