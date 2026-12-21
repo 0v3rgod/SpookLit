@@ -142,3 +142,7 @@ cd desktop && python3 -m unittest discover -s tests
 - Compartilhar trechos como imagem
 - Recomendações com base no que você leu
 - Importar da Goodreads ou StoryGraph
+
+## Licença
+
+MIT - veja `LICENSE`.
